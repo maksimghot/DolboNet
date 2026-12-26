@@ -1,6 +1,6 @@
 # Токен бота в Discord
 # Как получить: https://www.writebots.com/discord-bot-token/
-token = "ВСТАВЬТЕ_ТОКЕН_СЮДА"
+token = "MTQ5ODQ0OTE1NzcwNTMwNjI4NQ.GTnS8F.H5-Z13a5ZZ7ea6jiAgdhCZXFgmosedActWVOfk"
 
 # С какой вероятностью бот отправит сообщение, если обнаружит сообщение с его упоминанием (от 0 до 1)
 mention_prob = 1  # 100%
